@@ -1,5 +1,5 @@
 {
- "last_run": "2026-11-28 14:28",
+ "last_run": "2026-11-28 21:52",
  "mode": "part_time",
  "sources": {
   "reed": 254,
@@ -7,13 +7,13 @@
  },
  "fetched": 313,
  "kept": 17,
- "new": 1,
+ "new": 0,
  "dropped": 290,
  "collapsed_duplicates": 6,
  "api_calls": 62,
  "gemini_calls": 3,
  "errors": [],
- "duration_s": 140.0,
+ "duration_s": 138.2,
  "drop_reasons": [
   [
    "title not a finance role",
@@ -66,9 +66,18 @@
  ],
  "top": [
   {
+   "title": "Finance Manager",
+   "company": "Alexander Mae  Ltd",
+   "score": 92,
+   "pay": "\u00a340,000/yr FTE",
+   "hours": "20 hrs/wk, permanent, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5965693269?utm_medium=api&utm_source=dbe83e26",
+   "new": false
+  },
+  {
    "title": "Financial Accountant",
    "company": "Talk Staff",
-   "score": 85,
+   "score": 90,
    "pay": "\u00a345,000\u2013\u00a355,000/yr FTE",
    "hours": "part-time, contract, hours: confirm",
    "url": "https://www.adzuna.co.uk/jobs/details/5964932158?utm_medium=api&utm_source=dbe83e26",
@@ -77,16 +86,16 @@
   {
    "title": "Financial Accountant",
    "company": "Talk Staff Group Limited",
-   "score": 85,
+   "score": 90,
    "pay": "\u00a345,000\u2013\u00a355,000/yr FTE",
    "hours": "part-time, contract, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5964604138?se=wGQjvzfr8RGTKtsZlPx8Mw&utm_medium=api&utm_source=dbe83e26&v=BBAA4F3BFF15194D583AC031C6D73F34A638A64A",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5964604138?se=lpDMxnXr8RG9S4jfcVf4Cw&utm_medium=api&utm_source=dbe83e26&v=BBAA4F3BFF15194D583AC031C6D73F34A638A64A",
    "new": false
   },
   {
    "title": "Part-Time Credit Controller - Fully Remote",
    "company": "eRecruitSmart",
-   "score": 78,
+   "score": 88,
    "pay": "\u00a330,000\u2013\u00a332,000/yr FTE",
    "hours": "part-time",
    "url": "https://www.reed.co.uk/jobs/part-time-credit-controller-fully-remote/57584556",
@@ -95,16 +104,34 @@
   {
    "title": "Accounts Administrator",
    "company": "i2i Recruitment Consultancy",
-   "score": 75,
+   "score": 85,
    "pay": "\u00a315\u2013\u00a320/hr",
    "hours": "part-time, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-administrator/57552906",
    "new": false
   },
   {
+   "title": "Interim Assistant Management Accountant",
+   "company": "Hays Specialist Recruitment Limited",
+   "score": 77,
+   "pay": "\u00a318\u2013\u00a322/hr",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/interim-assistant-management-accountant/57544081",
+   "new": false
+  },
+  {
+   "title": "Accounts Assistant",
+   "company": "Robert Half",
+   "score": 72,
+   "pay": "\u00a330,000\u2013\u00a333,000/yr FTE",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/accounts-assistant/57619235",
+   "new": false
+  },
+  {
    "title": "Business Operations and Finance Coordinator",
    "company": "RW TALENT SOLUTIONS LTD",
-   "score": 73,
+   "score": 68,
    "pay": "",
    "hours": "part-time, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/business-operations-and-finance-coordinator/57618328",
@@ -113,28 +140,19 @@
   {
    "title": "Accounts Assistant and Bookkeeper \u2013 Midsomer Norton",
    "company": "Quantum",
-   "score": 72,
+   "score": 67,
    "pay": "\u00a326,419/yr FTE (est.)",
    "hours": "part-time, permanent, hours: confirm",
    "url": "https://www.adzuna.co.uk/jobs/details/5978963644?utm_medium=api&utm_source=dbe83e26",
    "new": false
   },
   {
-   "title": "Finance Manager",
-   "company": "Alexander Mae  Ltd",
-   "score": 67,
-   "pay": "\u00a340,000/yr FTE",
-   "hours": "20 hrs/wk, permanent, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5965693269?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
-   "title": "Interim Assistant Management Accountant",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 57,
-   "pay": "\u00a318\u2013\u00a322/hr",
+   "title": "Interim Accountant",
+   "company": "Morgan McKinley",
+   "score": 62,
+   "pay": "",
    "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/interim-assistant-management-accountant/57544081",
+   "url": "https://www.reed.co.uk/jobs/interim-accountant/57620337",
    "new": false
   },
   {
@@ -147,42 +165,6 @@
    "new": false
   },
   {
-   "title": "Interim Accountant",
-   "company": "Morgan McKinley",
-   "score": 47,
-   "pay": "",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/interim-accountant/57620337",
-   "new": false
-  },
-  {
-   "title": "Billing Support: Credit Note Records Assistant",
-   "company": "HRS Talent Solutions",
-   "score": 32,
-   "pay": "\u00a331,685/yr FTE (est.)",
-   "hours": "part-time, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5956301633?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
-   "title": "Independent Finance and Investment Committee Member",
-   "company": "Recovery Focus",
-   "score": 30,
-   "pay": "\u00a342,804/yr FTE (est.)",
-   "hours": "part-time, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5960987088?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
-   "title": "Co-opted Members, Audit and Risk Committee",
-   "company": "dBs Music",
-   "score": 27,
-   "pay": "\u00a355,698/yr FTE (est.)",
-   "hours": "part-time, contract, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981793345?utm_medium=api&utm_source=dbe83e26",
-   "new": true
-  },
-  {
    "title": "Interim Finance Assistant",
    "company": "Hays Specialist Recruitment Limited",
    "score": 25,
@@ -192,18 +174,36 @@
    "new": false
   },
   {
-   "title": "Accounts Assistant",
-   "company": "Robert Half",
-   "score": 25,
-   "pay": "\u00a330,000\u2013\u00a333,000/yr FTE",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/accounts-assistant/57619235",
+   "title": "Independent Finance and Investment Committee Member",
+   "company": "Recovery Focus",
+   "score": 15,
+   "pay": "\u00a342,804/yr FTE (est.)",
+   "hours": "part-time, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5960987088?utm_medium=api&utm_source=dbe83e26",
+   "new": false
+  },
+  {
+   "title": "Payroll Officer",
+   "company": "WeDoData",
+   "score": 12,
+   "pay": "\u00a328,594\u2013\u00a330,876/yr FTE",
+   "hours": "29.6 hrs/wk, contract, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5971755606?se=Lp0vyXXr8RGPKfIUkWfQjg&utm_medium=api&utm_source=dbe83e26&v=63A7DDB60AF58A3267E5A68C7F6E2F372B73ED03",
+   "new": false
+  },
+  {
+   "title": "Co-opted Members, Audit and Risk Committee",
+   "company": "dBs Music",
+   "score": 12,
+   "pay": "\u00a355,698/yr FTE (est.)",
+   "hours": "part-time, contract, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5981793345?utm_medium=api&utm_source=dbe83e26",
    "new": false
   }
  ],
  "sheet": {
-  "new": 1,
-  "updated": 16,
+  "new": 0,
+  "updated": 17,
   "total": 48,
   "ok": true
  }
