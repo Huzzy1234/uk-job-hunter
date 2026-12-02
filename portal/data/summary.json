@@ -1,31 +1,35 @@
 {
- "last_run": "2026-11-30 17:19",
+ "last_run": "2026-12-02 00:11",
  "mode": "part_time",
  "sources": {
-  "reed": 254,
-  "adzuna": 52
+  "reed": 253,
+  "adzuna": 56
  },
- "fetched": 306,
- "kept": 15,
- "new": 0,
- "dropped": 286,
- "collapsed_duplicates": 5,
- "api_calls": 62,
- "gemini_calls": 3,
- "errors": [],
- "duration_s": 145.8,
+ "fetched": 309,
+ "kept": 13,
+ "new": 2,
+ "dropped": 289,
+ "collapsed_duplicates": 7,
+ "api_calls": 63,
+ "gemini_calls": 6,
+ "errors": [
+  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'"
+ ],
+ "duration_s": 125.5,
  "drop_reasons": [
   [
    "title not a finance role",
-   207
+   206
   ],
   [
    "older than 21 days",
-   24
+   25
   ],
   [
    "outside Bristol area",
-   17
+   16
   ],
   [
    "title excluded",
@@ -33,18 +37,18 @@
   ],
   [
    "London, not remote",
-   6
+   7
   ],
   [
    "hybrid outside Bristol area",
-   4
-  ],
-  [
-   "22.5 hrs/week is over the 20-hour limit, permanent",
-   3
+   6
   ],
   [
    "full-time temp, not clearly a short vacation cover",
+   3
+  ],
+  [
+   "22.5 hrs/week is over the 20-hour limit, permanent",
    3
   ],
   [
@@ -52,11 +56,11 @@
    3
   ],
   [
-   "37.5 hrs/week is over the 20-hour limit temp, not clearly a short vacation cover",
+   "35 hrs/week is over the 20-hour limit, not a temp role",
    2
   ],
   [
-   "35 hrs/week is over the 20-hour limit, not a temp role",
+   "30 hrs/week is over the 20-hour limit, not a temp role",
    1
   ],
   [
@@ -66,145 +70,127 @@
  ],
  "top": [
   {
-   "title": "Accounts Administrator",
-   "company": "i2i Recruitment Consultancy",
-   "score": 80,
-   "pay": "\u00a315\u2013\u00a320/hr",
-   "hours": "part-time, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/accounts-administrator/57552906",
-   "new": false
-  },
-  {
    "title": "Financial Accountant",
    "company": "Talk Staff",
-   "score": 78,
+   "score": 80,
    "pay": "\u00a345,000\u2013\u00a355,000/yr FTE",
    "hours": "part-time, contract, hours: confirm",
    "url": "https://www.adzuna.co.uk/jobs/details/5964932158?utm_medium=api&utm_source=dbe83e26",
    "new": false
   },
   {
-   "title": "Financial Accountant",
-   "company": "Talk Staff Group Limited",
-   "score": 78,
-   "pay": "\u00a345,000\u2013\u00a355,000/yr FTE",
-   "hours": "part-time, contract, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5964604138?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
-   "title": "Business Operations and Finance Coordinator",
-   "company": "RW TALENT SOLUTIONS LTD",
-   "score": 68,
-   "pay": "",
-   "hours": "part-time, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/business-operations-and-finance-coordinator/57618328",
-   "new": false
-  },
-  {
-   "title": "Interim Assistant Management Accountant",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 57,
-   "pay": "\u00a318\u2013\u00a322/hr",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/interim-assistant-management-accountant/57544081",
-   "new": false
-  },
-  {
    "title": "Part-Time Credit Controller - Fully Remote",
    "company": "eRecruitSmart",
-   "score": 53,
+   "score": 78,
    "pay": "\u00a330,000\u2013\u00a332,000/yr FTE",
    "hours": "part-time",
    "url": "https://www.reed.co.uk/jobs/part-time-credit-controller-fully-remote/57584556",
    "new": false
   },
   {
-   "title": "Finance Manager",
-   "company": "Alexander Mae  Ltd",
-   "score": 52,
-   "pay": "\u00a340,000/yr FTE",
-   "hours": "18.75 hrs/wk, permanent, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5965693269?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
-   "title": "Senior Finance Business Analyst",
-   "company": "Aviva",
-   "score": 47,
-   "pay": "\u00a354,032/yr FTE (est.)",
-   "hours": "part-time, contract, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5966706484?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
-   "title": "Accounts Assistant",
-   "company": "Robert Half",
-   "score": 47,
-   "pay": "\u00a330,000\u2013\u00a333,000/yr FTE",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/accounts-assistant/57619235",
+   "title": "Business Operations and Finance Coordinator",
+   "company": "RW TALENT SOLUTIONS LTD",
+   "score": 76,
+   "pay": "",
+   "hours": "part-time, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/business-operations-and-finance-coordinator/57618328",
    "new": false
   },
   {
    "title": "Interim Accountant",
    "company": "Morgan McKinley",
-   "score": 47,
+   "score": 67,
    "pay": "",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/interim-accountant/57620337",
    "new": false
   },
   {
-   "title": "Payroll Officer",
-   "company": "WeDoData",
-   "score": 22,
-   "pay": "\u00a328,594\u2013\u00a330,876/yr FTE",
-   "hours": "29.6 hrs/wk, contract, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5971755606?utm_medium=api&utm_source=dbe83e26",
+   "title": "Financial Accountant",
+   "company": "Talk Staff Group Limited",
+   "score": 55,
+   "pay": "\u00a345,000\u2013\u00a355,000/yr FTE",
+   "hours": "part-time, contract, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5964604138?utm_medium=api&utm_source=dbe83e26",
    "new": false
   },
   {
-   "title": "Independent Finance and Investment Committee Member",
-   "company": "Recovery Focus",
-   "score": 20,
-   "pay": "\u00a342,804/yr FTE (est.)",
-   "hours": "part-time, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5960987088?utm_medium=api&utm_source=dbe83e26",
-   "new": false
+   "title": "Group Tax Manager - Tax & Treasury (Fully Remote)",
+   "company": "Cedar",
+   "score": 48,
+   "pay": "\u00a385,000\u2013\u00a390,000/yr FTE",
+   "hours": "part-time, permanent, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/group-tax-manager-tax-treasury-fully-remote/57626137",
+   "new": true
   },
   {
    "title": "Co-opted Members, Audit and Risk Committee",
    "company": "dBs Music",
-   "score": 17,
+   "score": 42,
    "pay": "\u00a355,698/yr FTE (est.)",
    "hours": "part-time, contract, hours: confirm",
    "url": "https://www.adzuna.co.uk/jobs/details/5981793345?utm_medium=api&utm_source=dbe83e26",
    "new": false
   },
   {
-   "title": "Interim Finance Assistant",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 15,
-   "pay": "\u00a315.5\u2013\u00a317.5/hr",
-   "hours": "37.5 hrs/wk, temp, vacation window only",
-   "url": "https://www.reed.co.uk/jobs/interim-finance-assistant/57581207",
+   "title": "Accounts and Tax, Business Services Senior Manager",
+   "company": "Michael Page Finance",
+   "score": 37,
+   "pay": "\u00a358,000\u2013\u00a368,000/yr FTE",
+   "hours": "part-time, permanent, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/accounts-and-tax-business-services-senior-manager/57632154",
+   "new": true
+  },
+  {
+   "title": "Independent Finance and Investment Committee Member",
+   "company": "Recovery Focus",
+   "score": 30,
+   "pay": "\u00a342,804/yr FTE (est.)",
+   "hours": "part-time, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5960987088?utm_medium=api&utm_source=dbe83e26",
+   "new": false
+  },
+  {
+   "title": "Finance Manager",
+   "company": "Alexander Mae  Ltd",
+   "score": 25,
+   "pay": "\u00a340,000/yr FTE",
+   "hours": "18 hrs/wk, permanent, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5965693269?utm_medium=api&utm_source=dbe83e26",
+   "new": false
+  },
+  {
+   "title": "Senior Finance Business Analyst",
+   "company": "Aviva",
+   "score": 25,
+   "pay": "\u00a354,032/yr FTE (est.)",
+   "hours": "part-time, contract, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5966706484?utm_medium=api&utm_source=dbe83e26",
+   "new": false
+  },
+  {
+   "title": "Payroll Officer",
+   "company": "WeDoData",
+   "score": 25,
+   "pay": "\u00a328,594\u2013\u00a330,876/yr FTE",
+   "hours": "29.6 hrs/wk, contract, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5971755606?utm_medium=api&utm_source=dbe83e26",
    "new": false
   },
   {
    "title": "Trustee Chair of the Audit & Finance Committee \u2013 Alongside",
    "company": "Moon Consulting",
-   "score": 12,
+   "score": 17,
    "pay": "\u00a353,052/yr FTE (est.)",
    "hours": "part-time, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5979778056?utm_medium=api&utm_source=dbe83e26",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5979778056?se=KtunvuTt8RGCVKvD_uTuqg&utm_medium=api&utm_source=dbe83e26&v=041E54418E770B0DA605683ABAE6EDC013F90451",
    "new": false
   }
  ],
  "sheet": {
-  "new": 0,
-  "updated": 15,
-  "total": 48,
+  "new": 2,
+  "updated": 11,
+  "total": 50,
   "ok": true
  }
 }
