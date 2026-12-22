@@ -1,41 +1,40 @@
 {
- "last_run": "2026-12-22 12:55",
+ "last_run": "2026-12-22 20:31",
  "mode": "part_time",
  "sources": {
-  "reed": 403,
-  "adzuna": 65
+  "reed": 365,
+  "adzuna": 68
  },
- "fetched": 468,
+ "fetched": 433,
  "kept": 19,
  "new": 0,
- "dropped": 446,
- "collapsed_duplicates": 3,
+ "dropped": 410,
+ "collapsed_duplicates": 4,
  "api_calls": 63,
- "gemini_calls": 6,
+ "gemini_calls": 5,
  "errors": [
-  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
   "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'"
  ],
- "duration_s": 111.9,
+ "duration_s": 110.3,
  "drop_reasons": [
   [
    "title not a finance role",
-   349
+   309
   ],
   [
    "outside Bristol area",
-   24
+   26
   ],
   [
    "older than 21 days",
    21
   ],
   [
-   "hybrid outside Bristol area",
-   10
+   "title excluded",
+   11
   ],
   [
-   "title excluded",
+   "hybrid outside Bristol area",
    10
   ],
   [
@@ -47,16 +46,16 @@
    5
   ],
   [
+   "22.5 hrs/week is over the 20-hour limit, not a temp role",
+   4
+  ],
+  [
    "25 hrs/week is over the 20-hour limit, not a temp role",
    4
   ],
   [
    "30 hrs/week is over the 20-hour limit, not a temp role",
    4
-  ],
-  [
-   "22.5 hrs/week is over the 20-hour limit, not a temp role",
-   3
   ],
   [
    "pay below \u00a312.71/hr",
@@ -78,15 +77,6 @@
    "new": false
   },
   {
-   "title": "Finance Manager \u2013 Part Time / Remote Working",
-   "company": "Kenneth Brian Associates Limited",
-   "score": 91,
-   "pay": "\u00a320\u2013\u00a325/hr",
-   "hours": "15 hrs/wk",
-   "url": "https://www.reed.co.uk/jobs/finance-manager--part-time-remote-working/57693212",
-   "new": false
-  },
-  {
    "title": "Finance Internship (Remote)",
    "company": "Springer Capital",
    "score": 75,
@@ -96,9 +86,27 @@
    "new": false
   },
   {
+   "title": "Finance Manager \u2013 Part Time / Remote Working",
+   "company": "Kenneth Brian Associates Limited",
+   "score": 71,
+   "pay": "\u00a320\u2013\u00a325/hr",
+   "hours": "15 hrs/wk",
+   "url": "https://www.reed.co.uk/jobs/finance-manager--part-time-remote-working/57693212",
+   "new": false
+  },
+  {
+   "title": "Accounts Payable Assistant",
+   "company": "Morgan McKinley",
+   "score": 67,
+   "pay": "",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/accounts-payable-assistant/57696112",
+   "new": false
+  },
+  {
    "title": "Accounts Payable Clerk",
    "company": "Robert Half",
-   "score": 69,
+   "score": 65,
    "pay": "\u00a315\u2013\u00a317/hr",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-clerk/57698488",
@@ -107,34 +115,25 @@
   {
    "title": "Accounts Payable Specialist",
    "company": "Gleeson Recruitment Group",
-   "score": 64,
+   "score": 60,
    "pay": "\u00a314\u2013\u00a315/hr",
    "hours": "hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-specialist/57686266",
    "new": false
   },
   {
-   "title": "Accounts Payable Assistant",
-   "company": "Morgan McKinley",
-   "score": 64,
-   "pay": "",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/accounts-payable-assistant/57696112",
-   "new": false
-  },
-  {
    "title": "Group Accountant/Finance Manager - Remote",
    "company": "Qualis Flow Limited",
-   "score": 50,
+   "score": 45,
    "pay": "\u00a354,098/yr FTE (est.)",
    "hours": "part-time, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6008087378?se=vKI85Ab-8RGwR-gctU1baw&utm_medium=api&utm_source=dbe83e26&v=F30B3BE2427C4E804CF0D102E970E7097FD584A5",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6008087378?se=4Fj1f0b-8RGnXsKDd3zf8A&utm_medium=api&utm_source=dbe83e26&v=F30B3BE2427C4E804CF0D102E970E7097FD584A5",
    "new": false
   },
   {
    "title": "Audit and Accounts Senior Accountant",
    "company": "Michael Page Finance",
-   "score": 37,
+   "score": 42,
    "pay": "\u00a338,000\u2013\u00a348,000/yr FTE",
    "hours": "hours: confirm",
    "url": "https://www.reed.co.uk/jobs/audit-and-accounts-senior-accountant/57642011",
@@ -143,10 +142,19 @@
   {
    "title": "Interim finance systems accountant",
    "company": "Hays Specialist Recruitment Limited",
-   "score": 37,
+   "score": 42,
    "pay": "",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/interim-finance-systems-accountant/57671317",
+   "new": false
+  },
+  {
+   "title": "Finance Business Partner",
+   "company": "Halliday Marx",
+   "score": 38,
+   "pay": "\u00a3325\u2013\u00a3350/day",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/finance-business-partner/57660039",
    "new": false
   },
   {
@@ -165,15 +173,6 @@
    "pay": "\u00a328,000\u2013\u00a332,000/yr FTE",
    "hours": "37.5 hrs/wk, temp, vacation window only",
    "url": "https://www.reed.co.uk/jobs/purchase-ledger-clerk/57661198",
-   "new": false
-  },
-  {
-   "title": "Finance Business Partner",
-   "company": "Halliday Marx",
-   "score": 25,
-   "pay": "\u00a3325\u2013\u00a3350/day",
-   "hours": "37.5 hrs/wk, temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/finance-business-partner/57660039",
    "new": false
   },
   {
