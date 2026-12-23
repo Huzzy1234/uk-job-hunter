@@ -1,33 +1,39 @@
 {
- "last_run": "2026-12-22 20:31",
+ "last_run": "2026-12-23 12:40",
  "mode": "part_time",
  "sources": {
-  "reed": 365,
-  "adzuna": 68
+  "reed": 372,
+  "adzuna": 64
  },
- "fetched": 433,
- "kept": 19,
+ "fetched": 436,
+ "kept": 18,
  "new": 0,
- "dropped": 410,
- "collapsed_duplicates": 4,
- "api_calls": 63,
- "gemini_calls": 5,
+ "dropped": 415,
+ "collapsed_duplicates": 3,
+ "api_calls": 62,
+ "gemini_calls": 8,
  "errors": [
-  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'"
+  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-3.5-flash-lite: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-3.5-flash-lite: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-3.8-flash: ReadTimeout: The read operation timed out",
+  "gemini gemini-3.8-flash: ReadTimeout: The read operation timed out",
+  "gemini: batch 2 unscored"
  ],
- "duration_s": 110.3,
+ "duration_s": 346.5,
  "drop_reasons": [
   [
    "title not a finance role",
-   309
-  ],
-  [
-   "outside Bristol area",
-   26
+   317
   ],
   [
    "older than 21 days",
-   21
+   26
+  ],
+  [
+   "outside Bristol area",
+   25
   ],
   [
    "title excluded",
@@ -35,11 +41,7 @@
   ],
   [
    "hybrid outside Bristol area",
-   10
-  ],
-  [
-   "self-employed / freelance",
-   5
+   8
   ],
   [
    "London, not remote",
@@ -50,12 +52,16 @@
    4
   ],
   [
+   "self-employed / freelance",
+   4
+  ],
+  [
    "25 hrs/week is over the 20-hour limit, not a temp role",
    4
   ],
   [
    "30 hrs/week is over the 20-hour limit, not a temp role",
-   4
+   3
   ],
   [
    "pay below \u00a312.71/hr",
@@ -68,24 +74,6 @@
  ],
  "top": [
   {
-   "title": "Banking and Payments Assistant",
-   "company": "Nisbets",
-   "score": 92,
-   "pay": "\u00a331,844/yr FTE (est.)",
-   "hours": "part-time, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5985986635?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
-   "title": "Finance Internship (Remote)",
-   "company": "Springer Capital",
-   "score": 75,
-   "pay": "\u00a327,901/yr FTE (est.)",
-   "hours": "part-time, contract, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/details/5994466631?utm_medium=api&utm_source=dbe83e26",
-   "new": false
-  },
-  {
    "title": "Finance Manager \u2013 Part Time / Remote Working",
    "company": "Kenneth Brian Associates Limited",
    "score": 71,
@@ -95,18 +83,18 @@
    "new": false
   },
   {
-   "title": "Accounts Payable Assistant",
-   "company": "Morgan McKinley",
-   "score": 67,
-   "pay": "",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/accounts-payable-assistant/57696112",
+   "title": "Banking and Payments Assistant",
+   "company": "Nisbets",
+   "score": 70,
+   "pay": "\u00a331,844/yr FTE (est.)",
+   "hours": "part-time, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5985986635?utm_medium=api&utm_source=dbe83e26",
    "new": false
   },
   {
    "title": "Accounts Payable Clerk",
    "company": "Robert Half",
-   "score": 65,
+   "score": 69,
    "pay": "\u00a315\u2013\u00a317/hr",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-clerk/57698488",
@@ -115,46 +103,82 @@
   {
    "title": "Accounts Payable Specialist",
    "company": "Gleeson Recruitment Group",
-   "score": 60,
+   "score": 64,
    "pay": "\u00a314\u2013\u00a315/hr",
    "hours": "hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-specialist/57686266",
    "new": false
   },
   {
-   "title": "Group Accountant/Finance Manager - Remote",
-   "company": "Qualis Flow Limited",
-   "score": 45,
-   "pay": "\u00a354,098/yr FTE (est.)",
-   "hours": "part-time, hours: confirm",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6008087378?se=4Fj1f0b-8RGnXsKDd3zf8A&utm_medium=api&utm_source=dbe83e26&v=F30B3BE2427C4E804CF0D102E970E7097FD584A5",
+   "title": "Accounts Payable Assistant",
+   "company": "Morgan McKinley",
+   "score": 62,
+   "pay": "",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/accounts-payable-assistant/57696112",
    "new": false
   },
   {
-   "title": "Audit and Accounts Senior Accountant",
-   "company": "Michael Page Finance",
-   "score": 42,
-   "pay": "\u00a338,000\u2013\u00a348,000/yr FTE",
+   "title": "Technical Account Consultant - Latent Defects",
+   "company": "Aviva",
+   "score": 56,
+   "pay": "\u00a363,678/yr FTE (est.)",
+   "hours": "part-time, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5998680144?utm_medium=api&utm_source=dbe83e26",
+   "new": false
+  },
+  {
+   "title": "Group Accountant/Finance Manager - Remote",
+   "company": "Qualis Flow Limited",
+   "score": 56,
+   "pay": "\u00a354,098/yr FTE (est.)",
+   "hours": "part-time, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6008087378?se=nj7ZYc3-8RG1o9dPtWcljA&utm_medium=api&utm_source=dbe83e26&v=F30B3BE2427C4E804CF0D102E970E7097FD584A5",
+   "new": false
+  },
+  {
+   "title": "Finance Internship (Remote)",
+   "company": "Springer Capital",
+   "score": 46,
+   "pay": "\u00a327,901/yr FTE (est.)",
+   "hours": "part-time, contract, hours: confirm",
+   "url": "https://www.adzuna.co.uk/jobs/details/5994466631?utm_medium=api&utm_source=dbe83e26",
+   "new": false
+  },
+  {
+   "title": "Finance Projects and Systems Lead",
+   "company": "Robert Half",
+   "score": 40,
+   "pay": "",
    "hours": "hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/audit-and-accounts-senior-accountant/57642011",
+   "url": "https://www.reed.co.uk/jobs/finance-projects-and-systems-lead/57702082",
    "new": false
   },
   {
    "title": "Interim finance systems accountant",
    "company": "Hays Specialist Recruitment Limited",
-   "score": 42,
+   "score": 35,
    "pay": "",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/interim-finance-systems-accountant/57671317",
    "new": false
   },
   {
-   "title": "Finance Business Partner",
-   "company": "Halliday Marx",
-   "score": 38,
-   "pay": "\u00a3325\u2013\u00a3350/day",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/finance-business-partner/57660039",
+   "title": "Payroll Lead",
+   "company": "Hays Specialist Recruitment Limited",
+   "score": 35,
+   "pay": "\u00a324\u2013\u00a327/hr",
+   "hours": "hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/payroll-lead/57691471",
+   "new": false
+  },
+  {
+   "title": "Audit and Accounts Senior Accountant",
+   "company": "Michael Page Finance",
+   "score": 25,
+   "pay": "\u00a338,000\u2013\u00a348,000/yr FTE",
+   "hours": "hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/audit-and-accounts-senior-accountant/57642011",
    "new": false
   },
   {
@@ -167,12 +191,12 @@
    "new": false
   },
   {
-   "title": "Purchase Ledger Clerk",
-   "company": "Greenwell Gleeson",
+   "title": "Finance Business Partner",
+   "company": "Halliday Marx",
    "score": 25,
-   "pay": "\u00a328,000\u2013\u00a332,000/yr FTE",
-   "hours": "37.5 hrs/wk, temp, vacation window only",
-   "url": "https://www.reed.co.uk/jobs/purchase-ledger-clerk/57661198",
+   "pay": "\u00a3325\u2013\u00a3350/day",
+   "hours": "37.5 hrs/wk, temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/finance-business-partner/57660039",
    "new": false
   },
   {
@@ -183,29 +207,11 @@
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-clerk/57678096",
    "new": false
-  },
-  {
-   "title": "Payroll Lead",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 25,
-   "pay": "\u00a324\u2013\u00a327/hr",
-   "hours": "hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/payroll-lead/57691471",
-   "new": false
-  },
-  {
-   "title": "Payroll Specialist",
-   "company": "Artis Recruitment",
-   "score": 25,
-   "pay": "\u00a3250\u2013\u00a3400/day",
-   "hours": "22.5 hrs/wk, temp, vacation window only",
-   "url": "https://www.reed.co.uk/jobs/payroll-specialist/57698523",
-   "new": false
   }
  ],
  "sheet": {
   "new": 0,
-  "updated": 19,
+  "updated": 18,
   "total": 70,
   "ok": true
  }
