@@ -1,52 +1,39 @@
 {
- "last_run": "2026-12-25 20:01",
+ "last_run": "2026-12-26 11:52",
  "mode": "part_time",
  "sources": {
-  "reed": 423,
-  "adzuna": 56
+  "reed": 425,
+  "adzuna": 70
  },
- "fetched": 479,
- "kept": 16,
+ "fetched": 495,
+ "kept": 17,
  "new": 0,
- "dropped": 460,
- "collapsed_duplicates": 3,
+ "dropped": 472,
+ "collapsed_duplicates": 6,
  "api_calls": 64,
- "gemini_calls": 4,
+ "gemini_calls": 6,
  "errors": [
-  "adzuna {'what': 'finance assistant', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'accounts assistant', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'assistant accountant', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'bookkeeper', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'payroll', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'treasury', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'treasury', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'payments', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'payments', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'reconciliation', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'reconciliation', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'credit control', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'credit control', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'finance analyst', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "adzuna {'what': 'accountant', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'"
+  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
+  "gemini gemini-3.5-flash-lite: HTTPStatusError: Server error '503 Service Unavailable'"
  ],
- "duration_s": 107.3,
+ "duration_s": 115.6,
  "drop_reasons": [
   [
    "title not a finance role",
-   358
+   364
   ],
   [
    "older than 21 days",
-   31
+   32
   ],
   [
    "outside Bristol area",
-   25
+   27
   ],
   [
    "title excluded",
-   10
+   12
   ],
   [
    "hybrid outside Bristol area",
@@ -54,10 +41,10 @@
   ],
   [
    "London, not remote",
-   7
+   6
   ],
   [
-   "22.5 hrs/week is over the 20-hour limit, not a temp role",
+   "self-employed / freelance",
    4
   ],
   [
@@ -65,7 +52,7 @@
    4
   ],
   [
-   "self-employed / freelance",
+   "22.5 hrs/week is over the 20-hour limit, not a temp role",
    3
   ],
   [
@@ -73,12 +60,12 @@
    3
   ],
   [
-   "37.5 hrs/week is over the 20-hour limit, not a temp role",
+   "22.5 hrs/week is over the 20-hour limit, permanent",
    2
   ],
   [
-   "22.5 hrs/week is over the 20-hour limit, permanent",
-   1
+   "30 hrs/week is over the 20-hour limit, not a temp role",
+   2
   ]
  ],
  "top": [
@@ -110,6 +97,15 @@
    "new": false
   },
   {
+   "title": "Finance Manager \u2013 Part Time / Remote Working",
+   "company": "Kenneth Brian Associates Limited",
+   "score": 66,
+   "pay": "\u00a320\u2013\u00a325/hr",
+   "hours": "15 hrs/wk",
+   "url": "https://www.reed.co.uk/jobs/finance-manager--part-time-remote-working/57693212",
+   "new": false
+  },
+  {
    "title": "Interim AR & Credit Control Assistant",
    "company": "Hays Specialist Recruitment Limited",
    "score": 65,
@@ -137,15 +133,6 @@
    "new": false
   },
   {
-   "title": "Finance Manager \u2013 Part Time / Remote Working",
-   "company": "Kenneth Brian Associates Limited",
-   "score": 61,
-   "pay": "\u00a320\u2013\u00a325/hr",
-   "hours": "15 hrs/wk",
-   "url": "https://www.reed.co.uk/jobs/finance-manager--part-time-remote-working/57693212",
-   "new": false
-  },
-  {
    "title": "Payroll Lead",
    "company": "Hays Specialist Recruitment Limited",
    "score": 60,
@@ -157,7 +144,7 @@
   {
    "title": "Interim Purchase Ledger Clerk",
    "company": "Hays Specialist Recruitment Limited",
-   "score": 57,
+   "score": 60,
    "pay": "",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/interim-purchase-ledger-clerk/57709749",
@@ -220,7 +207,7 @@
  ],
  "sheet": {
   "new": 0,
-  "updated": 16,
+  "updated": 17,
   "total": 73,
   "ok": true
  }
