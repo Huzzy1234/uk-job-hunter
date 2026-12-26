@@ -1,23 +1,25 @@
 {
- "last_run": "2026-12-26 11:52",
+ "last_run": "2026-12-26 19:01",
  "mode": "part_time",
  "sources": {
   "reed": 425,
-  "adzuna": 70
+  "adzuna": 67
  },
- "fetched": 495,
+ "fetched": 492,
  "kept": 17,
  "new": 0,
- "dropped": 472,
- "collapsed_duplicates": 6,
+ "dropped": 470,
+ "collapsed_duplicates": 5,
  "api_calls": 64,
- "gemini_calls": 6,
+ "gemini_calls": 3,
  "errors": [
-  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
-  "gemini gemini-2.5-flash: HTTPStatusError: Server error '503 Service Unavailable'",
-  "gemini gemini-3.5-flash-lite: HTTPStatusError: Server error '503 Service Unavailable'"
+  "adzuna {'what': 'accounts assistant', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'accounts assistant', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'assistant accountant', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'payroll', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'finance analyst', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
  ],
- "duration_s": 115.6,
+ "duration_s": 105.7,
  "drop_reasons": [
   [
    "title not a finance role",
@@ -29,11 +31,11 @@
   ],
   [
    "outside Bristol area",
-   27
+   26
   ],
   [
    "title excluded",
-   12
+   11
   ],
   [
    "hybrid outside Bristol area",
@@ -72,16 +74,16 @@
   {
    "title": "Part time Finance Assistant",
    "company": "Chiltern Recruitment Ltd",
-   "score": 83,
+   "score": 88,
    "pay": "\u00a332,000\u2013\u00a335,000/yr FTE",
-   "hours": "17.5 hrs/wk, permanent",
+   "hours": "20 hrs/wk, permanent",
    "url": "https://www.reed.co.uk/jobs/part-time-finance-assistant/57712285",
    "new": false
   },
   {
    "title": "Finance Internship (Remote)",
    "company": "Springer Capital",
-   "score": 70,
+   "score": 73,
    "pay": "\u00a327,901/yr FTE (est.)",
    "hours": "part-time, contract, hours: confirm",
    "url": "https://www.adzuna.co.uk/jobs/details/5994466631?utm_medium=api&utm_source=dbe83e26",
@@ -90,10 +92,19 @@
   {
    "title": "Accounts Payable Clerk",
    "company": "Robert Half",
-   "score": 67,
+   "score": 72,
    "pay": "\u00a315\u2013\u00a317/hr",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-clerk/57698488",
+   "new": false
+  },
+  {
+   "title": "Interim AR & Credit Control Assistant",
+   "company": "Hays Specialist Recruitment Limited",
+   "score": 72,
+   "pay": "\u00a315\u2013\u00a318/hr",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/interim-ar-credit-control-assistant/57709791",
    "new": false
   },
   {
@@ -106,18 +117,9 @@
    "new": false
   },
   {
-   "title": "Interim AR & Credit Control Assistant",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 65,
-   "pay": "\u00a315\u2013\u00a318/hr",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/interim-ar-credit-control-assistant/57709791",
-   "new": false
-  },
-  {
    "title": "Accounts Payable Specialist",
    "company": "Gleeson Recruitment Group",
-   "score": 62,
+   "score": 64,
    "pay": "\u00a314\u2013\u00a315/hr",
    "hours": "hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-specialist/57686266",
@@ -126,10 +128,19 @@
   {
    "title": "Accounts Payable Assistant",
    "company": "Morgan McKinley",
-   "score": 62,
+   "score": 64,
    "pay": "",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-assistant/57696112",
+   "new": false
+  },
+  {
+   "title": "Interim Purchase Ledger Clerk",
+   "company": "Hays Specialist Recruitment Limited",
+   "score": 64,
+   "pay": "",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/interim-purchase-ledger-clerk/57709749",
    "new": false
   },
   {
@@ -139,15 +150,6 @@
    "pay": "\u00a324\u2013\u00a327/hr",
    "hours": "hours: confirm",
    "url": "https://www.reed.co.uk/jobs/payroll-lead/57691471",
-   "new": false
-  },
-  {
-   "title": "Interim Purchase Ledger Clerk",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 60,
-   "pay": "",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/interim-purchase-ledger-clerk/57709749",
    "new": false
   },
   {
@@ -166,15 +168,6 @@
    "pay": "\u00a328,000\u2013\u00a332,000/yr FTE",
    "hours": "37.5 hrs/wk, temp, vacation window only",
    "url": "https://www.reed.co.uk/jobs/purchase-ledger-clerk/57661198",
-   "new": false
-  },
-  {
-   "title": "Finance Business Partner",
-   "company": "Halliday Marx",
-   "score": 25,
-   "pay": "\u00a3325\u2013\u00a3350/day",
-   "hours": "37.5 hrs/wk, temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/finance-business-partner/57660039",
    "new": false
   },
   {
@@ -202,6 +195,15 @@
    "pay": "\u00a328,000\u2013\u00a332,000/yr FTE",
    "hours": "37 hrs/wk, temp, vacation window only",
    "url": "https://www.reed.co.uk/jobs/payroll-administrator/57703579",
+   "new": false
+  },
+  {
+   "title": "Finance Business Partner",
+   "company": "Halliday Marx",
+   "score": 23,
+   "pay": "\u00a3325\u2013\u00a3350/day",
+   "hours": "37.5 hrs/wk, temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/finance-business-partner/57660039",
    "new": false
   }
  ],
