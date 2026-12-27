@@ -1,23 +1,30 @@
 {
- "last_run": "2026-12-27 11:59",
+ "last_run": "2026-12-27 19:01",
  "mode": "part_time",
  "sources": {
   "reed": 426,
-  "adzuna": 62
+  "adzuna": 51
  },
- "fetched": 488,
+ "fetched": 477,
  "kept": 17,
  "new": 0,
- "dropped": 466,
+ "dropped": 455,
  "collapsed_duplicates": 5,
  "api_calls": 63,
  "gemini_calls": 3,
- "errors": [],
- "duration_s": 89.9,
+ "errors": [
+  "adzuna {'what': 'finance assistant', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'accounts assistant', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'treasury', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'credit control', 'where': 'Bristol', 'distance': 24, 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'finance analyst', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "adzuna {'what': 'accountant', 'what_and': 'remote', 'part_time': 1}: HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://api.adzuna.com/v1/api/jobs/gb/search/1?\u2026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+ ],
+ "duration_s": 93.8,
  "drop_reasons": [
   [
    "title not a finance role",
-   362
+   358
   ],
   [
    "older than 21 days",
@@ -25,19 +32,19 @@
   ],
   [
    "outside Bristol area",
-   26
+   25
   ],
   [
    "title excluded",
-   11
-  ],
-  [
-   "hybrid outside Bristol area",
-   7
+   8
   ],
   [
    "London, not remote",
    6
+  ],
+  [
+   "hybrid outside Bristol area",
+   5
   ],
   [
    "self-employed / freelance",
@@ -77,7 +84,7 @@
   {
    "title": "Finance Internship (Remote)",
    "company": "Springer Capital",
-   "score": 75,
+   "score": 73,
    "pay": "\u00a327,901/yr FTE (est.)",
    "hours": "part-time, contract, hours: confirm",
    "url": "https://www.adzuna.co.uk/jobs/details/5994466631?utm_medium=api&utm_source=dbe83e26",
@@ -95,19 +102,10 @@
   {
    "title": "Accounts Payable Clerk",
    "company": "Robert Half",
-   "score": 67,
+   "score": 69,
    "pay": "\u00a315\u2013\u00a317/hr",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-clerk/57698488",
-   "new": false
-  },
-  {
-   "title": "Interim Purchase Ledger Clerk",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 67,
-   "pay": "",
-   "hours": "temp, hours: confirm",
-   "url": "https://www.reed.co.uk/jobs/interim-purchase-ledger-clerk/57709749",
    "new": false
   },
   {
@@ -122,7 +120,7 @@
   {
    "title": "Accounts Payable Specialist",
    "company": "Gleeson Recruitment Group",
-   "score": 62,
+   "score": 64,
    "pay": "\u00a314\u2013\u00a315/hr",
    "hours": "hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-specialist/57686266",
@@ -131,16 +129,25 @@
   {
    "title": "Accounts Payable Assistant",
    "company": "Morgan McKinley",
-   "score": 62,
+   "score": 64,
    "pay": "",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-assistant/57696112",
    "new": false
   },
   {
+   "title": "Interim Purchase Ledger Clerk",
+   "company": "Hays Specialist Recruitment Limited",
+   "score": 64,
+   "pay": "",
+   "hours": "temp, hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/interim-purchase-ledger-clerk/57709749",
+   "new": false
+  },
+  {
    "title": "Payroll Lead",
    "company": "Hays Specialist Recruitment Limited",
-   "score": 55,
+   "score": 60,
    "pay": "\u00a324\u2013\u00a327/hr",
    "hours": "hours: confirm",
    "url": "https://www.reed.co.uk/jobs/payroll-lead/57691471",
@@ -149,7 +156,7 @@
   {
    "title": "Interim finance systems accountant",
    "company": "Hays Specialist Recruitment Limited",
-   "score": 37,
+   "score": 47,
    "pay": "",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/interim-finance-systems-accountant/57671317",
@@ -160,7 +167,7 @@
    "company": "Halliday Marx",
    "score": 25,
    "pay": "\u00a3325\u2013\u00a3350/day",
-   "hours": "temp, hours: confirm",
+   "hours": "37.5 hrs/wk, temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/finance-business-partner/57660039",
    "new": false
   },
@@ -169,7 +176,7 @@
    "company": "SF Partners",
    "score": 25,
    "pay": "\u00a315\u2013\u00a316/hr",
-   "hours": "temp, hours: confirm",
+   "hours": "37.5 hrs/wk, temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-clerk/57678096",
    "new": false
   },
@@ -192,12 +199,12 @@
    "new": false
   },
   {
-   "title": "Payroll Administrator",
-   "company": "Hays Specialist Recruitment Limited",
-   "score": 20,
-   "pay": "\u00a328,000\u2013\u00a332,000/yr FTE",
-   "hours": "37 hrs/wk, temp, vacation window only",
-   "url": "https://www.reed.co.uk/jobs/payroll-administrator/57703579",
+   "title": "Finance Projects and Systems Lead",
+   "company": "Robert Half",
+   "score": 22,
+   "pay": "",
+   "hours": "hours: confirm",
+   "url": "https://www.reed.co.uk/jobs/finance-projects-and-systems-lead/57702082",
    "new": false
   }
  ],
