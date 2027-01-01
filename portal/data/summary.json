@@ -1,5 +1,5 @@
 {
- "last_run": "2027-01-01 13:53",
+ "last_run": "2027-01-01 21:26",
  "mode": "part_time",
  "sources": {
   "reed": 467,
@@ -13,7 +13,7 @@
  "api_calls": 64,
  "gemini_calls": 2,
  "errors": [],
- "duration_s": 85.0,
+ "duration_s": 83.1,
  "drop_reasons": [
   [
    "title not a finance role",
@@ -29,14 +29,14 @@
   ],
   [
    "title excluded",
-   10
-  ],
-  [
-   "London, not remote",
-   6
+   11
   ],
   [
    "25 hrs/week is over the 20-hour limit, not a temp role",
+   5
+  ],
+  [
+   "London, not remote",
    5
   ],
   [
@@ -68,10 +68,19 @@
   {
    "title": "Part time Finance Assistant",
    "company": "Chiltern Recruitment Ltd",
-   "score": 88,
+   "score": 93,
    "pay": "\u00a332,000\u2013\u00a335,000/yr FTE",
-   "hours": "20 hrs/wk, permanent",
+   "hours": "17.5 hrs/wk, permanent",
    "url": "https://www.reed.co.uk/jobs/part-time-finance-assistant/57712285",
+   "new": false
+  },
+  {
+   "title": "Finance Manager \u2013 Part Time / Remote Working",
+   "company": "Kenneth Brian Associates Limited",
+   "score": 71,
+   "pay": "\u00a320\u2013\u00a325/hr",
+   "hours": "15 hrs/wk",
+   "url": "https://www.reed.co.uk/jobs/finance-manager--part-time-remote-working/57693212",
    "new": false
   },
   {
@@ -81,15 +90,6 @@
    "pay": "\u00a315\u2013\u00a318/hr",
    "hours": "temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/interim-ar-credit-control-assistant/57709791",
-   "new": false
-  },
-  {
-   "title": "Finance Manager \u2013 Part Time / Remote Working",
-   "company": "Kenneth Brian Associates Limited",
-   "score": 66,
-   "pay": "\u00a320\u2013\u00a325/hr",
-   "hours": "15 hrs/wk",
-   "url": "https://www.reed.co.uk/jobs/finance-manager--part-time-remote-working/57693212",
    "new": false
   },
   {
@@ -142,7 +142,7 @@
    "company": "SF Partners",
    "score": 25,
    "pay": "\u00a315\u2013\u00a316/hr",
-   "hours": "temp, hours: confirm",
+   "hours": "37.5 hrs/wk, temp, hours: confirm",
    "url": "https://www.reed.co.uk/jobs/accounts-payable-clerk/57678096",
    "new": false
   },
